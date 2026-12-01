@@ -214,6 +214,7 @@ flowchart TB
     LOG --> DB
 ```
 ## Proposed Visual System Architecture
+
 ![Conflict-Aware Memory Project Architecture](./assets/system-architecture.png)
 
 ### 3. Architecture Layer Descriptions
